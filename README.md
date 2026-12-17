@@ -15,13 +15,13 @@ draw one little arm, get a whole snowflake. made for cutting window clings at ou
 5. take it to the vinyl cutter
 
 ## cool stuff
-draw one bit and it mirrors into all six arms
-loose pieces turn red, so you know what would fall off
-flimsy joints turn orange
-tiny holes turn green, and it offers to patch them when you save
-teeny pinholes under 0.1 inch fill themselves in
-warnings are measured at the real finished size
-preview before you download
+1. draw one bit and it mirrors into all six arms
+2. loose pieces turn red, so you know what would fall off
+3. flimsy joints turn orange
+4. tiny holes turn green, and it offers to patch them when you save
+5. teeny pinholes under 0.1 inch fill themselves in
+6. warnings are measured at the real finished size
+7. preview before you download
 
 works in the browser, nothing to install.
 
