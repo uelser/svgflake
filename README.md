@@ -1,5 +1,7 @@
 # snowflake generator 3000
 
+generate SVG files for vinyl cutting
+
 draw one little arm, get a whole snowflake. made for cutting window clings at our library makerspace.
 
 ### [make a snowflake →](https://uelser.github.io/svgflake/)
